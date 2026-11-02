@@ -4,7 +4,7 @@
 package address
 
 // CLDRVersion is the CLDR version from which the country list is derived.
-const CLDRVersion = "48.0.0"
+const CLDRVersion = "49.0.0"
 
 var countries = map[string]string{
 	"AF": "Afghanistan",
@@ -92,7 +92,7 @@ var countries = map[string]string{
 	"FR": "France",
 	"GF": "French Guiana",
 	"PF": "French Polynesia",
-	"TF": "French Southern Territories",
+	"TF": "French Southern and Antarctic Lands",
 	"GA": "Gabon",
 	"GM": "Gambia",
 	"GE": "Georgia",
@@ -110,7 +110,7 @@ var countries = map[string]string{
 	"GW": "Guinea-Bissau",
 	"GY": "Guyana",
 	"HT": "Haiti",
-	"HM": "Heard & McDonald Islands",
+	"HM": "Heard Island & McDonald Islands",
 	"HN": "Honduras",
 	"HK": "Hong Kong SAR China",
 	"HU": "Hungary",
@@ -218,7 +218,7 @@ var countries = map[string]string{
 	"ES": "Spain",
 	"LK": "Sri Lanka",
 	"BL": "St. Barthélemy",
-	"SH": "St. Helena",
+	"SH": "St. Helena, Ascension & Tristan da Cunha",
 	"KN": "St. Kitts & Nevis",
 	"LC": "St. Lucia",
 	"MF": "St. Martin",
