@@ -640,7 +640,7 @@ var formats = map[string]Format{
 			"KU", "Kalimantan Utara", "BB", "Kepulauan Bangka Belitung", "KR", "Kepulauan Riau",
 			"LA", "Lampung", "MA", "Maluku", "MU", "Maluku Utara",
 			"NB", "Nusa Tenggara Barat", "NT", "Nusa Tenggara Timur", "PA", "Papua",
-			"PB", "Papua Barat", "PD", "Papua Barat Daya", "PE", "Papua Pengunungan",
+			"PB", "Papua Barat", "PD", "Papua Barat Daya", "PE", "Papua Pegunungan",
 			"PS", "Papua Selatan", "PT", "Papua Tengah", "RI", "Riau",
 			"SR", "Sulawesi Barat", "SN", "Sulawesi Selatan", "ST", "Sulawesi Tengah",
 			"SG", "Sulawesi Tenggara", "SA", "Sulawesi Utara", "SB", "Sumatera Barat",
