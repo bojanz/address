@@ -864,6 +864,9 @@ var formats = map[string]Format{
 		Layout:     "%1\n%2\n%3\n%L, %R",
 		Required:   []Field{FieldLine1, FieldLocality, FieldRegion},
 		RegionType: RegionTypeIsland,
+		Regions: NewRegionMap(
+			"N", "Nevis", "K", "St. Kitts",
+		),
 	},
 	"KP": {
 		Locale:      Locale{Language: "ko"},
@@ -1673,6 +1676,11 @@ var formats = map[string]Format{
 		Layout:     "%1\n%2\n%3\n%L\n%R",
 		Required:   []Field{FieldLine1, FieldLocality},
 		RegionType: RegionTypeIsland,
+		Regions: NewRegionMap(
+			"FUN", "Funafuti", "NMG", "Nanumaga", "NMA", "Nanumea",
+			"Niulakita", "Niulakita", "NIT", "Niutao", "NUI", "Nui",
+			"NKF", "Nukufetau", "NKL", "Nukulaelae", "VAI", "Vaitupu",
+		),
 	},
 	"TW": {
 		Locale:            Locale{Language: "zh", Script: "Hant"},
