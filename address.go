@@ -89,7 +89,8 @@ func (f Format) CheckPostalCode(postalCode string) bool {
 
 // PostalCodeValidationPattern returns the full regex pattern for validating the postal code.
 func (f Format) PostalCodeValidationPattern() string {
-	return "^" + f.PostalCodePattern + "$"
+	// The group makes the anchors apply to every alternative in the pattern.
+	return "^(?:" + f.PostalCodePattern + ")$"
 }
 
 // SelectLayout selects the correct layout for the given locale.
