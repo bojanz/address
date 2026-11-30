@@ -114,8 +114,8 @@ func TestFormat_CheckPostalCode(t *testing.T) {
 		// Valid postal code, pattern with alternatives.
 		{"KZ", "050012", true},
 		// Invalid postal codes, pattern with alternatives.
-		{"KZ", "050012-junk", false},
-		{"KZ", "junk-Z00Y5M3", false},
+		{"KZ", "Z00Y5M3-junk", false},
+		{"KZ", "junk-050012", false},
 		// Country with no predefined pattern.
 		{"AG", "AG123", false},
 		// Country with no predefined pattern.

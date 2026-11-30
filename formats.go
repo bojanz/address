@@ -407,7 +407,7 @@ var formats = map[string]Format{
 		Locale:            Locale{Language: "ar"},
 		Layout:            "%1\n%2\n%3\n%L\n%R\n%P",
 		Required:          []Field{FieldLine1, FieldLocality, FieldRegion},
-		PostalCodePattern: `\d{5}`,
+		PostalCodePattern: `\d{7}|\d{5}`,
 		Regions: NewRegionMap(
 			"ALX", "Alexandria", "ASN", "Aswan", "AST", "Asyut",
 			"BH", "Beheira", "BNS", "Beni Suef", "C", "Cairo",
@@ -915,7 +915,7 @@ var formats = map[string]Format{
 		Layout:            "%1\n%2\n%3\n%P, %L\n%R",
 		Required:          []Field{FieldLine1, FieldLocality, FieldPostalCode},
 		RegionType:        RegionTypeRegion,
-		PostalCodePattern: `\d{6}|[A-Z0-9]{7}`,
+		PostalCodePattern: `[A-Z]\d{2}[A-Z0-9]{4}|\d{6}`,
 		Regions: NewRegionMap(
 			"10", "Abai Region", "11", "Akmola Region", "15", "Aktobe Region",
 			"75", "Almaty", "19", "Almaty Region", "71", "Astana",
@@ -1168,7 +1168,7 @@ var formats = map[string]Format{
 	"NL": {
 		Layout:            "%1\n%2\n%3\n%P %L",
 		Required:          []Field{FieldLine1, FieldLocality, FieldPostalCode},
-		PostalCodePattern: `\d{4} ?[A-Z]{2}`,
+		PostalCodePattern: `[1-9]\d{3} ?(?:[A-RT-Z][A-Z]|S[BCE-RT-Z])`,
 	},
 	"NO": {
 		Layout:            "%1\n%2\n%3\n%P %L",
@@ -1339,7 +1339,7 @@ var formats = map[string]Format{
 	},
 	"PY": {
 		Layout:            "%1\n%2\n%3\n%P %L %R",
-		PostalCodePattern: `\d{4}`,
+		PostalCodePattern: `\d{6}`,
 		Regions: NewRegionMap(
 			"16", "Alto Paraguay", "10", "Alto Paraná", "13", "Amambay",
 			"ASU", "Asunción", "19", "Boquerón", "5", "Caaguazú",
@@ -1547,7 +1547,7 @@ var formats = map[string]Format{
 	"SV": {
 		Layout:            "%1\n%2\n%3\n%P-%L\n%R",
 		Required:          []Field{FieldLine1, FieldLocality, FieldRegion},
-		PostalCodePattern: `CP [1-3][1-7][0-2]\d`,
+		PostalCodePattern: `(?:CP )?[1-3][1-7][0-2]\d`,
 		Regions: NewRegionMap(
 			"AH", "Ahuachapán", "CA", "Cabañas", "CH", "Chalatenango",
 			"CU", "Cuscatlán", "LI", "La Libertad", "PA", "La Paz",
