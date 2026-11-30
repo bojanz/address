@@ -111,6 +111,8 @@ func TestFormat_CheckPostalCode(t *testing.T) {
 		{"FR", "A75002", false},
 		// Invalid postal code.
 		{"FR", "75002B", false},
+		// Valid postal code, lowercase.
+		{"NL", "1234 ab", true},
 		// Valid postal code, pattern with alternatives.
 		{"KZ", "050012", true},
 		// Invalid postal codes, pattern with alternatives.

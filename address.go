@@ -79,6 +79,7 @@ func (f Format) CheckRegion(region string) bool {
 // CheckPostalCode checks whether the given postal code is valid.
 //
 // An empty postal code is considered valid.
+// Matching is case-insensitive.
 func (f Format) CheckPostalCode(postalCode string) bool {
 	if postalCode == "" {
 		return true
@@ -90,7 +91,7 @@ func (f Format) CheckPostalCode(postalCode string) bool {
 // PostalCodeValidationPattern returns the full regex pattern for validating the postal code.
 func (f Format) PostalCodeValidationPattern() string {
 	// The group makes the anchors apply to every alternative in the pattern.
-	return "^(?:" + f.PostalCodePattern + ")$"
+	return "(?i)^(?:" + f.PostalCodePattern + ")$"
 }
 
 // SelectLayout selects the correct layout for the given locale.
