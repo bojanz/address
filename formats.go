@@ -100,8 +100,8 @@ var formats = map[string]Format{
 	"AU": {
 		Layout:            "%1\n%2\n%3\n%L %R %P",
 		Required:          []Field{FieldLine1, FieldLocality, FieldRegion, FieldPostalCode},
-		RegionType:        RegionTypeState,
 		LocalityType:      LocalityTypeSuburb,
+		RegionType:        RegionTypeState,
 		PostalCodePattern: `\d{4}`,
 		ShowRegionID:      true,
 		Regions: NewRegionMap(
@@ -175,8 +175,8 @@ var formats = map[string]Format{
 	"BR": {
 		Layout:            "%1\n%2\n%3\n%S\n%L-%R\n%P",
 		Required:          []Field{FieldLine1, FieldRegion, FieldLocality, FieldPostalCode},
-		RegionType:        RegionTypeState,
 		SublocalityType:   SublocalityTypeNeighborhood,
+		RegionType:        RegionTypeState,
 		PostalCodePattern: `\d{5}-?\d{3}`,
 		ShowRegionID:      true,
 		Regions: NewRegionMap(
@@ -493,8 +493,8 @@ var formats = map[string]Format{
 	"FR": {
 		Layout:            "%1\n%2\n%3\n%P %L",
 		Required:          []Field{FieldLine1, FieldLocality, FieldPostalCode},
-		PostalCodePattern: `\d{2} ?\d{3}`,
 		RegionType:        RegionTypeRegion,
+		PostalCodePattern: `\d{2} ?\d{3}`,
 	},
 	"GB": {
 		Layout:            "%1\n%2\n%3\n%L\n%P",
@@ -579,8 +579,8 @@ var formats = map[string]Format{
 		Layout:       "%1\n%2\n%3\n%L\n%R",
 		LocalLayout:  "%R\n%L\n%1\n%2\n%3",
 		Required:     []Field{FieldLine1, FieldRegion},
-		RegionType:   RegionTypeArea,
 		LocalityType: LocalityTypeDistrict,
+		RegionType:   RegionTypeArea,
 		// HK areas have no ISO codes assigned.
 		Regions: NewRegionMap(
 			"Kowloon", "Kowloon",
@@ -650,8 +650,8 @@ var formats = map[string]Format{
 	"IE": {
 		Layout:            "%1\n%2\n%3\n%S\n%L\n%R\n%P",
 		Required:          []Field{FieldLine1, FieldLocality},
-		RegionType:        RegionTypeCounty,
 		SublocalityType:   SublocalityTypeTownland,
+		RegionType:        RegionTypeCounty,
 		PostalCodeType:    PostalCodeTypeEir,
 		PostalCodePattern: `[\dA-Z]{3} ?[\dA-Z]{4}`,
 		Regions: NewRegionMap(
@@ -879,8 +879,8 @@ var formats = map[string]Format{
 		Layout:            "%1\n%2\n%3\n%S\n%L\n%R\n%P",
 		LocalLayout:       "%R %L%S\n%1\n%2\n%3",
 		Required:          []Field{FieldLine1, FieldLocality, FieldRegion, FieldPostalCode},
-		RegionType:        RegionTypeDoSi,
 		SublocalityType:   SublocalityTypeDistrict,
+		RegionType:        RegionTypeDoSi,
 		PostalCodePattern: `\d{5}`,
 		Regions: NewRegionMap(
 			"26", "Busan", "43", "Chungcheongbuk-do", "44", "Chungcheongnam-do",
@@ -1066,8 +1066,8 @@ var formats = map[string]Format{
 	"MX": {
 		Layout:            "%1\n%2\n%3\n%S\n%P %L, %R",
 		Required:          []Field{FieldLine1, FieldLocality, FieldRegion, FieldPostalCode},
-		RegionType:        RegionTypeState,
 		SublocalityType:   SublocalityTypeNeighborhood,
+		RegionType:        RegionTypeState,
 		PostalCodePattern: `\d{5}`,
 		ShowRegionID:      true,
 		Regions: NewRegionMap(
@@ -1087,8 +1087,8 @@ var formats = map[string]Format{
 	"MY": {
 		Layout:            "%1\n%2\n%3\n%S\n%P %L\n%R",
 		Required:          []Field{FieldLine1, FieldLocality, FieldRegion, FieldPostalCode},
-		RegionType:        RegionTypeState,
 		SublocalityType:   SublocalityTypeVillageTownship,
+		RegionType:        RegionTypeState,
 		PostalCodePattern: `\d{5}`,
 		Regions: NewRegionMap(
 			"01", "Johor", "02", "Kedah", "03", "Kelantan",
@@ -1218,8 +1218,8 @@ var formats = map[string]Format{
 	"PE": {
 		Layout:            "%1\n%2\n%3\n%L %P\n%R",
 		Required:          []Field{FieldLine1, FieldLocality, FieldRegion},
-		RegionType:        RegionTypeRegion,
 		LocalityType:      LocalityTypeDistrict,
+		RegionType:        RegionTypeRegion,
 		PostalCodePattern: `[0-2]\d{4}`,
 		Regions: NewRegionMap(
 			"AMA", "Amazonas", "ANC", "Ancash", "APU", "Apurimac",
