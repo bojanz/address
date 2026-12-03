@@ -1704,6 +1704,7 @@ var formats = map[string]Format{
 		Layout:            "%1\n%2\n%3\n%L, %R %P",
 		LocalLayout:       "%P\n%R%L\n%1\n%2\n%3",
 		Required:          []Field{FieldLine1, FieldLocality, FieldRegion, FieldPostalCode},
+		LocalityType:      LocalityTypeDistrict,
 		RegionType:        RegionTypeCounty,
 		PostalCodePattern: `\d{3}(?:\d{2,3})?`,
 		Regions: NewRegionMap(
