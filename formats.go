@@ -377,8 +377,9 @@ var formats = map[string]Format{
 		PostalCodePattern: `\d{4}`,
 	},
 	"DO": {
-		Layout:            "%1\n%2\n%3\n%P %L",
+		Layout:            "%1\n%2\n%3\n%S\n%P %L",
 		Required:          []Field{FieldLine1, FieldLocality},
+		SublocalityType:   SublocalityTypeNeighborhood,
 		PostalCodePattern: `\d{5}`,
 	},
 	"DZ": {
