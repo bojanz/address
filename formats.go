@@ -1340,6 +1340,7 @@ var formats = map[string]Format{
 	},
 	"PY": {
 		Layout:            "%1\n%2\n%3\n%P %L %R",
+		RegionType:        RegionTypeDepartment,
 		PostalCodePattern: `\d{6}`,
 		Regions: NewRegionMap(
 			"16", "Alto Paraguay", "10", "Alto Paraná", "13", "Amambay",
@@ -1524,6 +1525,7 @@ var formats = map[string]Format{
 	"SO": {
 		Layout:            "%1\n%2\n%3\n%L, %R %P",
 		Required:          []Field{FieldLine1, FieldLocality, FieldRegion},
+		RegionType:        RegionTypeRegion,
 		PostalCodePattern: `[A-Z]{2} ?\d{5}`,
 		ShowRegionID:      true,
 		Regions: NewRegionMap(
@@ -1536,8 +1538,9 @@ var formats = map[string]Format{
 		),
 	},
 	"SR": {
-		Layout:   "%1\n%2\n%3\n%L\n%R",
-		Required: []Field{FieldLine1, FieldLocality},
+		Layout:     "%1\n%2\n%3\n%L\n%R",
+		Required:   []Field{FieldLine1, FieldLocality},
+		RegionType: RegionTypeDistrict,
 		Regions: NewRegionMap(
 			"BR", "Brokopondo", "CM", "Commewijne", "CR", "Coronie",
 			"MA", "Marowijne", "NI", "Nickerie", "PR", "Para",
@@ -1548,6 +1551,7 @@ var formats = map[string]Format{
 	"SV": {
 		Layout:            "%1\n%2\n%3\n%P-%L\n%R",
 		Required:          []Field{FieldLine1, FieldLocality, FieldRegion},
+		RegionType:        RegionTypeDepartment,
 		PostalCodePattern: `(?:CP )?[1-3][1-7][0-2]\d`,
 		Regions: NewRegionMap(
 			"AH", "Ahuachapán", "CA", "Cabañas", "CH", "Chalatenango",
@@ -1809,6 +1813,7 @@ var formats = map[string]Format{
 	"UY": {
 		Layout:            "%1\n%2\n%3\n%P %L %R",
 		Required:          []Field{FieldLine1, FieldLocality},
+		RegionType:        RegionTypeDepartment,
 		PostalCodePattern: `\d{5}`,
 		Regions: NewRegionMap(
 			"AR", "Artigas", "CA", "Canelones", "CL", "Cerro Largo",
