@@ -878,7 +878,7 @@ var formats = map[string]Format{
 	"KR": {
 		Locale:            Locale{Language: "ko"},
 		Layout:            "%1\n%2\n%3\n%S\n%L\n%R\n%P",
-		LocalLayout:       "%R %L%S\n%1\n%2\n%3",
+		LocalLayout:       "%R %L%S\n%1\n%2\n%3\n%P",
 		Required:          []Field{FieldLine1, FieldLocality, FieldRegion, FieldPostalCode},
 		SublocalityType:   SublocalityTypeDistrict,
 		RegionType:        RegionTypeDoSi,
