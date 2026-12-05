@@ -624,7 +624,7 @@ var formats = map[string]Format{
 		PostalCodePattern: `\d{4}`,
 	},
 	"HU": {
-		Layout:            " %L\n%1\n%2\n%3\n%P",
+		Layout:            "%L\n%1\n%2\n%3\n%P",
 		Required:          []Field{FieldLine1, FieldLocality, FieldPostalCode},
 		PostalCodePattern: `\d{4}`,
 	},
