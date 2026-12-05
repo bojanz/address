@@ -1339,7 +1339,7 @@ var formats = map[string]Format{
 		),
 	},
 	"PY": {
-		Layout:            "%1\n%2\n%3\n%P %L %R",
+		Layout:            "%1\n%2\n%3\n%P %L, %R",
 		RegionType:        RegionTypeDepartment,
 		PostalCodePattern: `\d{6}`,
 		Regions: NewRegionMap(
@@ -1811,7 +1811,7 @@ var formats = map[string]Format{
 		),
 	},
 	"UY": {
-		Layout:            "%1\n%2\n%3\n%P %L %R",
+		Layout:            "%1\n%2\n%3\n%P - %L, %R",
 		Required:          []Field{FieldLine1, FieldLocality},
 		RegionType:        RegionTypeDepartment,
 		PostalCodePattern: `\d{5}`,
