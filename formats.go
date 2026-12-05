@@ -302,8 +302,9 @@ var formats = map[string]Format{
 		),
 	},
 	"CO": {
-		Layout:            "%1\n%2\n%3\n%L, %R, %P",
+		Layout:            "%1\n%2\n%3\n%S\n%L, %R, %P",
 		Required:          []Field{FieldLine1, FieldLocality, FieldRegion},
+		SublocalityType:   SublocalityTypeNeighborhood,
 		RegionType:        RegionTypeDepartment,
 		PostalCodePattern: `\d{6}`,
 		ShowRegionID:      true,
