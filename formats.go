@@ -364,7 +364,7 @@ var formats = map[string]Format{
 	"CZ": {
 		Layout:            "%1\n%2\n%3\n%P %L",
 		Required:          []Field{FieldLine1, FieldLocality, FieldPostalCode},
-		PostalCodePattern: `\d{3} ?\d{2}`,
+		PostalCodePattern: `[1-7]\d{2} ?\d{2}`,
 	},
 	"DE": {
 		Layout:            "%1\n%2\n%3\n%P %L",
@@ -1511,7 +1511,7 @@ var formats = map[string]Format{
 	"SK": {
 		Layout:            "%1\n%2\n%3\n%P %L",
 		Required:          []Field{FieldLine1, FieldLocality, FieldPostalCode},
-		PostalCodePattern: `\d{3} ?\d{2}`,
+		PostalCodePattern: `[089]\d{2} ?\d{2}`,
 	},
 	"SM": {
 		Layout:            "%1\n%2\n%3\n%P %L",
