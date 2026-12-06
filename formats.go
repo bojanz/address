@@ -1587,6 +1587,7 @@ var formats = map[string]Format{
 		Layout:            "%1\n%2\n%3\n%S, %L\n%R %P",
 		LocalLayout:       "%1\n%2\n%3\n%S %L\n%R %P",
 		Required:          []Field{FieldLine1, FieldLocality, FieldRegion},
+		LocalityType:      LocalityTypeDistrict,
 		PostalCodePattern: `\d{5}`,
 		Regions: NewRegionMap(
 			"37", "Amnat Charoen", "15", "Ang Thong", "10", "Bangkok",
