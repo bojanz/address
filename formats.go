@@ -1830,7 +1830,15 @@ var formats = map[string]Format{
 	"UZ": {
 		Layout:            "%1\n%2\n%3\n%P %L\n%R",
 		Required:          []Field{FieldLine1, FieldLocality},
+		RegionType:        RegionTypeRegion,
 		PostalCodePattern: `\d{6}`,
+		Regions: NewRegionMap(
+			"AN", "Andijon", "BU", "Buxoro", "FA", "Farg‘ona",
+			"JI", "Jizzax", "NG", "Namangan", "NW", "Navoiy",
+			"QA", "Qashqadaryo", "QR", "Qoraqalpog‘iston Respublikasi", "SA", "Samarqand",
+			"SI", "Sirdaryo", "SU", "Surxondaryo", "TK", "Toshkent",
+			"TO", "Toshkent viloyati", "XO", "Xorazm",
+		),
 	},
 	"VA": {
 		Layout:            "%1\n%2\n%3\n%P %L",
