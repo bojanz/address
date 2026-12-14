@@ -84,14 +84,17 @@ func (f Format) CheckPostalCode(postalCode string) bool {
 	if postalCode == "" {
 		return true
 	}
-	rx := regexp.MustCompile(f.PostalCodeValidationPattern())
+	rx := regexp.MustCompile("(?i)" + f.PostalCodeValidationPattern())
 	return rx.MatchString(postalCode)
 }
 
 // PostalCodeValidationPattern returns the full regex pattern for validating the postal code.
+//
+// The pattern has no inline flags, to stay usable by other regex engines (e.g. JavaScript).
+// Callers are expected to match case-insensitively.
 func (f Format) PostalCodeValidationPattern() string {
 	// The group makes the anchors apply to every alternative in the pattern.
-	return "(?i)^(?:" + f.PostalCodePattern + ")$"
+	return "^(?:" + f.PostalCodePattern + ")$"
 }
 
 // SelectLayout selects the correct layout for the given locale.
