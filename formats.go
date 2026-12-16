@@ -24,7 +24,7 @@ var formats = map[string]Format{
 		Required:   []Field{FieldLine1, FieldRegion},
 		RegionType: RegionTypeEmirate,
 		Regions: NewRegionMap(
-			"AZ", "Abu Dhabi", "AJ", "Ajmān", "DU", "Dubai",
+			"AZ", "Abu Dhabi", "AJ", "Ajman", "DU", "Dubai",
 			"FU", "Fujairah", "RK", "Ras Al Khaimah", "SH", "Sharjah",
 			"UQ", "Umm Al Quwain",
 		),
